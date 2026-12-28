@@ -1,10 +1,10 @@
 {
-    "title": "AJU studio | Bespoke Branding and Design",
+    "title": "Ajul Labs",
     "color_scheme": "light",
     "accent_color": "red",
     "base_font": "fraunces",
     "header": {
-        "title": "AJU",
+        "title": "Ajul Labs",
         "logo": "images/aju_logo.svg",
         "logo_alt": "AJU studio logo",
         "has_nav": true,
@@ -27,7 +27,7 @@
         ]
     },
     "footer": {
-        "content": "&copy; AJU studio. All rights reserved.",
+        "content": "&copy; Ajul Labs. All rights reserved.",
         "has_social": true,
         "social_links": [
             {
