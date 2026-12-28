@@ -1,6 +1,6 @@
-# AJU studio (`ajustudio.co`)
+# Ajul Labs (`ajul-labs.co`)
 
-> Bespoke branding and design studio based in Nairobi, Kenya. Crafting distinctive visual identities, digital experiences, and design systems in the pursuit of impact and excellence.
+> Independent Research and Innovation Lab based in Nairobi, Kenya. Crafting impactful, enduring artefacts in the pursuit of impact, innovation, stewardship and excellence.
 
 ---
 
@@ -82,4 +82,4 @@ hugo --gc --minify
 
 ## 📄 License & Credits
 
-© AJU studio. All rights reserved.
+© Ajul Labs. All rights reserved.
