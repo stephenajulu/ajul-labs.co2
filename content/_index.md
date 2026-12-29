@@ -5,11 +5,23 @@ sections:
   - type: hero_section
     section_id: hero
     title: >-
-      We are a bespoke branding and design studio located in Nairobi.
+      Building impactful, enduring artefacts
+    content: >-
+      An independent experimental innovation laboratory exploring possibilities and crafting useful, enduring artefacts.
+    
+      Where Curiosity Gets a Workbench.
+    
+      Interesting Ideas.
+    
+      Questionable Experiments.
+    
+      Useful Discoveries.
+    
+      Founded and led by Stephen Ajulu.
   - type: portfolio_section
     section_id: latest-projects
     layout_style: mosaic
-    projects_number: 6
+    projects_number: 3
     view_all_label: Want more? →
     view_all_url: portfolio
   - type: grid_section
