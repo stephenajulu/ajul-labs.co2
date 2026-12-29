@@ -5,7 +5,7 @@ sections:
   - type: hero_section
     section_id: hero
     title: >-
-      Building impactful, enduring artefacts
+      Building impactful & enduring artefacts
     subtitle: Interesting Ideas. Questionable Experiments. Useful Discoveries.
     content:
   - type: portfolio_section
