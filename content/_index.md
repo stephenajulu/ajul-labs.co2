@@ -22,27 +22,27 @@ sections:
     grid_items:
       - title: Digital & Intelligent Systems
         subtitle: Software, websites, data and systems that reason, remember and adapt.
-        image: images/service-1.svg
+        image:
         content:
       - title: Physical Products & Engineering
         subtitle: Objects, mechanisms and hardware meant to be used and repaired.
-        image: images/service-2.svg
+        image:
         content:
       - title: Research & Emerging Technologies
         subtitle: Questions asked early, while the answers are still cheap.
-        image: images/service-3.svg
+        image:
         content:
       - title: Sustainable & Resilient Systems
         subtitle: Infrastructure that keeps working when the conditions change.
-        image: images/service-2.svg
+        image:
         content:
       - title: Experiences & Interactions
         subtitle: Interfaces, tools and environments people actually inhabit.
-        image: images/service-1.svg
+        image:
         content:
       - title: Experimental Ventures
         subtitle: Discoveries that outgrow the bench and become something else.
-        image: images/service-3.svg
+        image:
         content:
   - type: cta_section
     section_id: cta
