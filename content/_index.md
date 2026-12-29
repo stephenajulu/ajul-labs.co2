@@ -13,7 +13,7 @@ sections:
     section_id: latest-projects
     layout_style: mosaic
     projects_number: 6
-    view_all_label: Want more? →
+    view_all_label: Browse the archive
     view_all_url: portfolio
   - type: grid_section
     section_id: services
