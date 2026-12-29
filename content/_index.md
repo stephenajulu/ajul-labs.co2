@@ -6,6 +6,7 @@ sections:
     section_id: hero
     title: >-
       Building impactful, enduring artefacts
+    subtitle: Interesting Ideas. Questionable Experiments. Useful Discoveries.
     content: >-
       An independent experimental innovation laboratory exploring possibilities and crafting useful, enduring artefacts. Founded and led by Stephen Ajulu.
   - type: portfolio_section
@@ -16,57 +17,72 @@ sections:
     view_all_url: portfolio
   - type: grid_section
     section_id: services
-    title: Services
+    title: What we explore
     col_number: three
     grid_items:
-      - title: Brand Identity
-        subtitle: Credibility takes years. We design it in a less than a fortnight.
+      - title: Digital & Intelligent Systems
+        subtitle: Software, websites, data and systems that reason, remember and adapt.
+        image: images/service-1.svg
+        content: >-
+          
+      - title: Physical Products & Engineering
+        subtitle: Objects, mechanisms and hardware meant to be used and repaired.
+        image: images/service-2.svg
+        content: >-
+          
+      - title: Research & Emerging Technologies
+        subtitle: Questions asked early, while the answers are still cheap.
         image: images/service-3.svg
         content: >-
-          Your brand should define categories, speak to your customers and be the envy of your competitors.
-      - title: Website Design & Development
-        subtitle: Your website should do more than look good and load fast.
+        
+      - title: Sustainable & Resilient Systems
+        subtitle: Infrastructure that keeps working when the conditions change.
+        image: images/service-2.svg
+        content: >-
+          
+      - title: Experiences & Interactions
+        subtitle: Interfaces, tools and environments people actually inhabit.
+        image: images/service-1.svg
+        content: >-
+          
+      - title: Experimental Ventures
+        subtitle: Discoveries that outgrow the bench and become something else.
         image: images/service-3.svg
         content: >-
-          Build credibility, earn clicks, and drive conversion. Awards? Just a bonus
-      - title: Brand & Digital Prescence
-        subtitle: From first impression to first enquiry.
-        image: images/service-3.svg
-        content: >-
-          We design distinctive brands and conversion-focused websites that help ambitious businesses look established, earn trust, and grow faster.
+        
   - type: cta_section
     section_id: cta
-    title: A brand is only as good as the emotion it evokes
+    title: Let's make something worthwhile
     content: >-
-       Interested in working with us? Whether you’re a new brand looking to build a visual identity from the ground up, or a seasoned brand looking for a complete visual re-fresh, we’re here to help.
+       An interesting question, an ambitious idea, an unconventional challenge. Every worthwhile project starts somewhere.
     actions:
-      - label: Let's start a project →
+      - label: Get in touch →
         url: /contact
         style: button
     image: images/cta.svg
     image_alt: Illustration
     bg_color: light
 seo:
-  title: AJU studio | Bespoke Branding and Design
+  title: Ajul Labs — Independent Experimental Innovation Laboratory
   description: >-
-    AJU is a bespoke branding and design studio located in Nairobi. Our focus? The evolution of branding and design in the pursuit of impact and excellence.
+    An independent experimental innovation laboratory in Nairobi, Kenya. Exploring possibilities and crafting useful, enduring artefacts through research, design, experimentation and engineering.
   extra:
     - name: 'og:type'
       value: website
       keyName: property
     - name: 'og:title'
-      value: AJU studio | Bespoke Branding and Design
+      value: Ajul Labs — Independent Experimental Innovation Laboratory
       keyName: property
     - name: 'og:description'
       value: >-
-        AJU is a bespoke branding and design studio located in Nairobi. Our focus? The evolution of branding and design in the pursuit of impact and excellence.
+        An independent experimental innovation laboratory in Nairobi, Kenya. Exploring possibilities and crafting useful, enduring artefacts through research, design, experimentation and engineering.
       keyName: property
     - name: 'twitter:card'
       value: summary
     - name: 'twitter:title'
-      value: AJU studio | Bespoke Branding and Design
+      value: Ajul Labs — Independent Experimental Innovation Laboratory
     - name: 'twitter:description'
       value: >-
-        AJU is a bespoke branding and design studio located in Nairobi. Our focus? The evolution of branding and design in the pursuit of impact and excellence.
+        An independent experimental innovation laboratory in Nairobi, Kenya. Exploring possibilities and crafting useful, enduring artefacts through research, design, experimentation and engineering.
 layout: advanced
 ---
