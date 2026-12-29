@@ -7,26 +7,11 @@ sections:
     title: >-
       Building impactful, enduring artefacts
     content: >-
-      An independent experimental innovation laboratory exploring possibilities and crafting useful, enduring artefacts.
-
-
-      Where Curiosity Gets a Workbench.
-
-
-      Interesting Ideas.
-
-
-      Questionable Experiments.
-
-
-      Useful Discoveries.
-
-
-      Founded and led by Stephen Ajulu.
+      An independent experimental innovation laboratory exploring possibilities and crafting useful, enduring artefacts. Founded and led by Stephen Ajulu.
   - type: portfolio_section
     section_id: latest-projects
     layout_style: mosaic
-    projects_number: 3
+    projects_number: 6
     view_all_label: Want more? →
     view_all_url: portfolio
   - type: grid_section
