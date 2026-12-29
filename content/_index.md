@@ -10,7 +10,7 @@ sections:
     content:
   - type: portfolio_section
     section_id: latest-projects
-    layout_style: mosaic
+    layout_style: tiles
     projects_number: 6
     view_all_label: Browse the archive
     view_all_url: portfolio
