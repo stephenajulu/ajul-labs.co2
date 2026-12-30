@@ -41,11 +41,6 @@ sections:
         subtitle: Discoveries that outgrow the bench and become something else.
         image:
         content:
-  - type: posts_section
-    section_id: latest-posts
-    title:
-    col_number: two
-    posts_number: 2
   - type: cta_section
     section_id: cta
     title: Where Curiosity Gets A Workbench.
@@ -58,6 +53,11 @@ sections:
     image:
     image_alt:
     bg_color: light
+  - type: posts_section
+    section_id: latest-posts
+    title:
+    col_number: two
+    posts_number: 2
 seo:
   title: Ajul Labs — Independent Experimental Innovation Laboratory
   description: >-
