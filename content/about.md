@@ -6,21 +6,19 @@ sections:
     subtitle: A workbench for questions that don’t fit anywhere else.
     content: >-
       Ajul Labs is an independent experimental innovation laboratory. It exists to explore ideas, investigate possibilities, and develop useful, thoughtfully crafted, enduring artefacts.
-
-
-      Curiosity without boundaries. Engineering with intention.
-
-
+    image: images/ajul-workstation.jpeg
+    image_alt: Ajul Labs Workstation
+   
+  - type: content_section
+    title: Philosophy
+    subtitle: Curiosity without boundaries. Engineering with intention.
+    content: >-
       The laboratory began after hours, as a place to test ideas that did not fit anywhere else — a spare desk, a notebook, and the freedom to follow a question further than was strictly sensible. That freedom is still the point.
 
       What changed is the standard. An independent laboratory can explore whatever it likes, but it owes the work the discipline of a real institution: careful records, honest claims, and artefacts that hold up outside the workshop.
 
       Our mission is to explore possibilities and craft useful, enduring artefacts and to be honest about which of the two happened.
-    image: images/ajul-workstation.jpeg
-    image_alt: Ajul Labs Workstation
-   
-  - type: content_section
-    content: >-
+    
       ### Principles
     
       - Curiosity is our starting point: Work begins with a question worth the effort, not with a service we want to sell.
