@@ -49,7 +49,7 @@ sections:
     actions:
       - label: Browse all posts
         url: blog
-        style: primary
+        style: button
   - type: cta_section
     section_id: cta
     title: Where Curiosity Gets A Workbench.
