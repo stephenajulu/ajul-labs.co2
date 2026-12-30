@@ -103,30 +103,30 @@ sections:
         style: button
     bg_color: light
 seo:
-  title: About Us
-  description: This is the about us page
+  title: Studio — About Ajul Labs
+  description: Studio on Ajul Labs. An independent experimental innovation laboratory exploring possibilities.
   extra:
     - name: 'og:type'
       value: website
       keyName: property
     - name: 'og:title'
-      value: About Us
+      value: Studio — About Ajul Labs
       keyName: property
     - name: 'og:description'
-      value: This is the about us page
+      value: Studio on Ajul Labs. An independent experimental innovation laboratory exploring possibilities.
       keyName: property
     - name: 'og:image'
-      value: images/about.jpg
+      value: images/ajul-workstation.jpeg
       keyName: property
       relativeUrl: true
     - name: 'twitter:card'
       value: summary_large_image
     - name: 'twitter:title'
-      value: About Us
+      value: Studio — About Ajul Labs
     - name: 'twitter:description'
-      value: This is the about us page
+      value: Studio on Ajul Labs. An independent experimental innovation laboratory exploring possibilities.
     - name: 'twitter:image'
-      value: images/about.jpg
+      value: images/ajul-workstation.jpeg
       relativeUrl: true
 layout: advanced
 ---
