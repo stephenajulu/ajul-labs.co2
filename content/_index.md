@@ -44,9 +44,9 @@ sections:
         content:
   - type: cta_section
     section_id: cta
-    title: Curiosity is where it starts. Making is where it gets interesting.
+    title: Curiosity is where it starts...
     content: >-
-       Ajul Labs explores ideas across disciplines, challenges assumptions, and turns promising possibilities into tangible artefacts through research, design, experimentation, and engineering.
+       Making is where it gets interesting. Ajul Labs explores ideas across disciplines, challenges assumptions, and turns promising possibilities into tangible artefacts through research, design, experimentation, and engineering. There is no list of industries we serve. There is a way of working: find a question worth the effort, understand it properly, build something that answers it, and keep what survives contact with reality. Some of it becomes a product. Some of it becomes a tool, a paper, or a note explaining why the obvious approach failed. Not every experiment needs to become a business — but every one is documented honestly. Have an interesting challenge? We collaborate with individuals, organisations and ventures to investigate ideas, develop concepts, engineer prototypes and create thoughtful solutions.
     actions:
       - label: The Studio ↗
         url: /about
