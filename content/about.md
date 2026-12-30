@@ -33,7 +33,7 @@ sections:
       
   - type: content_section
     title: Approach
-    subtitle: Curiosity without boundaries. Engineering with intention.
+    subtitle: A guiding process, not a mandatory one.
     content: >-
 
       1. Question: Find the version of the problem that is actually worth answering.
@@ -49,7 +49,32 @@ sections:
       6. Refine: Remove what the prototype proved unnecessary.
       
       7. Release or Learn: Ship it, or document why not. Both are results.
-      
+
+  - type: content_section
+    title: Founder & Laboratory
+    subtitle: Stephen Ajulu
+    content: >-
+      Founded and led by Stephen Ajulu, Ajul Labs brings together curiosity, multidisciplinary thinking and practical engineering to explore ideas and create useful artefacts.
+
+      The laboratory began after hours, as a place to test ideas that did not fit anywhere else. It has since become an independent practice with its own questions, its own bench, and a growing body of documented work.
+  - type: grid_section
+    col_number: two
+    grid_items:
+      - title: The Most High Yah
+        subtitle: 'CEO & Strategic Director'
+        content: >-
+          “Unless the Lord builds the house, the builders labor in vain.” — Psalm 127:1
+      - title: Stephen Ajulu
+        subtitle: 'Founder & Laboratory Director'
+        content: >-
+          I execute the blueprint with gratitude, stewarding the gifts provided and building the vision faithfully on the ground.
+        actions:
+          - label: Twitter
+            url: 'https://x.com/stephenajulu'
+            style: icon
+            icon: twitter
+            new_window: true
+   
   - type: cta_section
     section_id: cta
     title: Have a question worth the effort? Start there.
