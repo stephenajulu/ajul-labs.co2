@@ -9,8 +9,8 @@ sections:
     content: Interesting Ideas. Questionable Experiments. Useful Discoveries.
   - type: portfolio_section
     section_id: latest-projects
-    layout_style: tiles
-    projects_number: 6
+    layout_style: mosaic
+    projects_number: 4
     view_all_label: Browse the archive
     view_all_url: portfolio
   - type: grid_section
