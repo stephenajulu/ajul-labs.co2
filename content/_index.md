@@ -6,7 +6,7 @@ sections:
     section_id: hero
     title: >-
       Building impactful & enduring artefacts
-    content: We are an independent innovation laboratory. <br> Our Philosophy: Interesting Ideas. Questionable Experiments. Useful Discoveries.
+    content: "We are an independent innovation laboratory. <br> Our Philosophy: Interesting Ideas. Questionable Experiments. Useful Discoveries."
   - type: portfolio_section
     section_id: latest-projects
     layout_style: mosaic
