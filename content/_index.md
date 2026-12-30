@@ -50,8 +50,8 @@ sections:
       - label: Get In Touch ↗
         url: /about
         style: button
-    image: images/cta.svg
-    image_alt: Illustration
+    image:
+    image_alt:
     bg_color: light
 seo:
   title: Ajul Labs — Independent Experimental Innovation Laboratory
