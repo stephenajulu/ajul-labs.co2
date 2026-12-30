@@ -15,7 +15,6 @@ sections:
     view_all_url: portfolio
   - type: grid_section
     section_id: services
-    title: What we explore
     col_number: three
     grid_items:
       - title: Digital & Intelligent Systems
