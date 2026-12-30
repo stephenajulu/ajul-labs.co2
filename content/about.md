@@ -1,6 +1,6 @@
 ---
-title: Studio
-subtitle: A workbench for questions that don’t fit anywhere else.
+title: A workbench for questions that don’t fit anywhere else.
+subtitle: About Ajul Labs
 hide_title: false
 sections:
   - type: content_section
