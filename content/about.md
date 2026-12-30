@@ -53,6 +53,10 @@ sections:
     content:
     image: images/cta.svg
     image_alt: Illustration
+    actions:
+      - label: Get In Touch ↗
+        url: /about
+        style: button
     bg_color: light
 seo:
   title: About Us
