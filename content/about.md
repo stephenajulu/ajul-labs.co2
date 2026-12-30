@@ -70,7 +70,7 @@ sections:
     content: >-
       Ajul Labs is founder-led and deliberately small. Projects bring in specialists as they are needed — researchers, engineers, designers, developers, makers and domain experts — assembled around the question rather than the org chart.
 
-      Collaboration is most useful when a partner brings something the laboratory does not have: knowledge of a place, a material, a market, a method, or a problem that has resisted an easy answer. We are building these relationships across Africa and worldwide.<br>[Let's Collaborate ↗](/contact/).
+      Collaboration is most useful when a partner brings something the laboratory does not have: knowledge of a place, a material, a market, a method, or a problem that has resisted an easy answer. We are building these relationships across Africa and worldwide.<br><br>[Let's Collaborate ↗](/contact/).
 
   - type: grid_section
     title: Ecosystem
