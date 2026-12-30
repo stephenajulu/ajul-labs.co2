@@ -16,8 +16,8 @@ sections:
       What changed is the standard. An independent laboratory can explore whatever it likes, but it owes the work the discipline of a real institution: careful records, honest claims, and artefacts that hold up outside the workshop.
 
       Our mission is to explore possibilities and craft useful, enduring artefacts and to be honest about which of the two happened.
-    image: images/about.jpg
-    image_alt: Our team in the meeting room
+    image: images/ajul-workstation.jpeg
+    image_alt: Ajul Labs Workstation
    
   - type: content_section
     content: >-
