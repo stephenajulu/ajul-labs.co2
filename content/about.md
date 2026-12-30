@@ -52,12 +52,12 @@ sections:
 
   - type: content_section
     title: Founder & Laboratory
-    subtitle: Stephen Ajulu
     content: >-
       Founded and led by Stephen Ajulu, Ajul Labs brings together curiosity, multidisciplinary thinking and practical engineering to explore ideas and create useful artefacts.
 
       The laboratory began after hours, as a place to test ideas that did not fit anywhere else. It has since become an independent practice with its own questions, its own bench, and a growing body of documented work.
   - type: grid_section
+    subtitle: Main Team
     col_number: two
     grid_items:
       - title: The Most High Yah
@@ -67,13 +67,7 @@ sections:
       - title: Stephen Ajulu
         subtitle: 'Founder & Laboratory Director'
         content: >-
-          I execute the blueprint with gratitude, stewarding the gifts provided and building the vision faithfully on the ground.
-        actions:
-          - label: Twitter
-            url: 'https://x.com/stephenajulu'
-            style: icon
-            icon: twitter
-            new_window: true
+          I execute the blueprint with gratitude and build the vision faithfully on the ground.
    
   - type: cta_section
     section_id: cta
