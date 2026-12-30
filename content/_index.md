@@ -20,9 +20,9 @@ sections:
     content: >-
        Ajul Labs explores ideas across disciplines, challenges assumptions, and turns promising possibilities into tangible artefacts through research, design, experimentation, and engineering.
     actions:
-      - label: The Studio →
+      - label: The Studio ↗
         url: /about
-        style: button
+        style: link
     bg_color: light
   - type: grid_section
     section_id: services
