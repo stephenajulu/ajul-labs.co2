@@ -1,104 +1,45 @@
 ---
-title: Our Story
+title: Studio
+subtitle: A workbench for questions that don’t fit anywhere else.
 hide_title: false
 sections:
   - type: content_section
     content: >-
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus vel
-      venenatis augue. Suspendisse tincidunt, nibh eget sodales eleifend, lectus
-      magna elementum lorem, ut bibendum tellus turpis quis risus. Vivamus
-      sagittis enim est, et semper lectus hendrerit ut.
+      Ajul Labs is an independent experimental innovation laboratory. It exists to explore ideas, investigate possibilities, and develop useful, thoughtfully crafted, enduring artefacts.
 
 
-      In sollicitudin imperdiet turpis quis accumsan. Pellentesque euismod
-      turpis et nisi fermentum accumsan.
+      Curiosity without boundaries. Engineering with intention.
+
+
+      The laboratory began after hours, as a place to test ideas that did not fit anywhere else — a spare desk, a notebook, and the freedom to follow a question further than was strictly sensible. That freedom is still the point.
+
+      What changed is the standard. An independent laboratory can explore whatever it likes, but it owes the work the discipline of a real institution: careful records, honest claims, and artefacts that hold up outside the workshop.
+
+      Our mission is to explore possibilities and craft useful, enduring artefacts and to be honest about which of the two happened.
+
+
+      ### Principles
+      - Curiosity is our starting point: Work begins with a question worth the effort, not with a service we want to sell.
+      - Disciplines are tools, not boundaries: Software, hardware, research and design are methods. The problem decides which ones are used.
+      - Experimentation is essential: A hypothesis is only worth having if it can be tested, and only useful if the test is recorded.
+      - Craft matters: Details are not decoration. The joint, the label, the error message — they are the work.
+      - Value is measured by what endures: We would rather make one thing that lasts than five that impress for a season.
+
+      ### Approach
+      1. Question: Find the version of the problem that is actually worth answering.
+      2. Investigate: Read, ask, take things apart. Understand the constraints before proposing anything.
+      3. Experiment: Test the riskiest assumption cheaply and early, and write down what happened.
+      4. Design: Give the answer a form: structure, interface, materials, language.
+      5. Engineer: Build it properly enough to survive contact with real use.
+      6. Refine: Remove what the prototype proved unnecessary.
+      7. Release or Learn: Ship it, or document why not. Both are results.
     image: images/about.jpg
     image_alt: Our team in the meeting room
-  - type: grid_section
-    section_id: team
-    title: The Team
-    subtitle: An optional subtitle of the section
-    col_number: three
-    grid_items:
-      - title: Gustav Purpleson
-        image: images/team-1.png
-        subtitle: 'Co-Founder, Creative Director'
-        content: >-
-          Pretium aenean pharetra magna ac placerat vestibulum. Imperdiet sed
-          euismod nisi porta lorem mollis.
-        actions:
-          - label: Twitter
-            url: 'https://twitter.com/'
-            style: icon
-            icon: twitter
-            new_window: true
-      - title: Hilary Ouse
-        image: images/team-2.png
-        subtitle: 'Co-Founder, Creative Director'
-        content: >-
-          Dictum fusce ut placerat orci nulla pellentesque. Ipsum faucibus vitae
-          aliquet nec ullamcorper sit.
-        actions:
-          - label: Twitter
-            url: 'https://twitter.com/'
-            style: icon
-            icon: twitter
-            new_window: true
-      - title: Gordon Norman
-        image: images/team-3.png
-        subtitle: Creative Producer
-        content: >-
-          Interdum velit euismod in pellentesque massa placerat duis ultricies
-          lacus.
-        actions:
-          - label: Twitter
-            url: 'https://twitter.com/'
-            style: icon
-            icon: twitter
-            new_window: true
-          - label: Instagram
-            url: 'https://www.instagram.com/'
-            style: icon
-            icon: instagram
-            new_window: true
-      - title: Parsley Montana
-        image: images/team-4.png
-        subtitle: 'Senior Designer, Motion Graphics'
-        content: >-
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-          eiusmod tempor incididunt ut labore et dolore magna aliqua.
-        actions:
-          - label: Twitter
-            url: 'https://twitter.com/'
-            style: icon
-            icon: twitter
-            new_window: true
-          - label: Instagram
-            url: 'https://www.instagram.com/'
-            style: icon
-            icon: instagram
-            new_window: true
-      - title: Brandon Guidelines
-        image: images/team-5.png
-        subtitle: Graphic Designer
-        content: >-
-          Mattis ullamcorper velit sed ullamcorper morbi tincidunt ornare massa
-          eget.
-        actions:
-          - label: Twitter
-            url: 'https://twitter.com/'
-            style: icon
-            icon: twitter
-            new_window: true
   - type: cta_section
     section_id: cta
-    title: Become a Team Player
-    content: >-
-      We are always looking for great people to join our team. If you are
-      interested in working for Agency, please send an email to
-      [email@example.com](mailto:email@example.com) with your CV and which
-      position you are interested in.
-    image: images/cta-about.svg
+    title: Have a question worth the effort? Start there.
+    content:
+    image: images/cta.svg
     image_alt: Illustration
     bg_color: light
 seo:
