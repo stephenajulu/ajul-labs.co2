@@ -46,10 +46,6 @@ sections:
     title:
     col_number: two
     posts_number: 2
-    actions:
-      - label: Browse all posts
-        url: blog
-        style: link
   - type: cta_section
     section_id: cta
     title: Where Curiosity Gets A Workbench.
