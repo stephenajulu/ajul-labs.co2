@@ -52,7 +52,7 @@ sections:
 
   - type: grid_section
     title: Team
-    subtitle: Founded and led by Stephen Ajulu, Ajul Labs brings together curiosity, multidisciplinary thinking and practical engineering to explore ideas and create useful artefacts. The laboratory began after hours, as a place to test ideas that did not fit anywhere else. It has since become an independent practice with its own questions, its own bench, and a growing body of documented work.
+    content: Founded and led by Stephen Ajulu, Ajul Labs brings together curiosity, multidisciplinary thinking and practical engineering to explore ideas and create useful artefacts. The laboratory began after hours, as a place to test ideas that did not fit anywhere else. It has since become an independent practice with its own questions, its own bench, and a growing body of documented work.
     col_number: two
     grid_items:
       - title: The Most High Yah
