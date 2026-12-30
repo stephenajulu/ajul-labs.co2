@@ -41,6 +41,15 @@ sections:
         subtitle: Discoveries that outgrow the bench and become something else.
         image:
         content:
+  - type: posts_section
+    section_id: latest-posts
+    title: Writings
+    col_number: two
+    posts_number: 2
+    actions:
+      - label: Browse all posts
+        url: blog
+        style: primary
   - type: cta_section
     section_id: cta
     title: Where Curiosity Gets A Workbench.
