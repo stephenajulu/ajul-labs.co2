@@ -1,7 +1,7 @@
 {
     "title": "Ajul Labs",
     "color_scheme": "light",
-    "accent_color": "indigo",
+    "accent_color": "purple",
     "base_font": "fraunces",
     "header": {
         "title": "Ajul Labs",
@@ -17,6 +17,11 @@
             {
                 "label": "Journal",
                 "url": "/blog/",
+                "style": "link"
+            },
+            {
+                "label": "About",
+                "url": "/about/",
                 "style": "link"
             },
             {
