@@ -63,7 +63,32 @@ sections:
         subtitle: 'Founder & Laboratory Director'
         content: >-
           I execute the blueprint with gratitude and build the vision faithfully on the ground.
-   
+
+  - type: content_section
+    title: Collaboration
+    subtitle: A small laboratory with a wide bench.
+    content: >-
+      Ajul Labs is founder-led and deliberately small. Projects bring in specialists as they are needed — researchers, engineers, designers, developers, makers and domain experts — assembled around the question rather than the org chart.
+
+      Collaboration is most useful when a partner brings something the laboratory does not have: knowledge of a place, a material, a market, a method, or a problem that has resisted an easy answer. We are building these relationships across Africa and worldwide.
+
+  - type: grid_section
+    title: Ecosystem
+    col_number: three
+    grid_items:
+      - title: Ajul Labs
+        subtitle: 'Laboratory Co'
+        content: >-
+          An experimental innovation and creation environment: research, design, engineering, prototypes, and early products.
+      - title: JULZ
+        subtitle: 'Holding Co'
+        content: >-
+          The wider ecosystem Ajul Labs belongs to, a structure intended to steward businesses, brands, products, solutions and ventures that emerge from the work.
+      - title: Julz Insight
+        subtitle: 'Infrastructure Co'
+        content: >-
+          A separate practice focused on managed business systems, infrastructure, automation, and strategic technology advisory.
+
   - type: cta_section
     section_id: cta
     title: Have a question worth the effort? Start there.
