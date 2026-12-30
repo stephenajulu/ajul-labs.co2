@@ -21,19 +21,29 @@ sections:
       ### Principles
     
       - Curiosity is our starting point: Work begins with a question worth the effort, not with a service we want to sell.
+      
       - Disciplines are tools, not boundaries: Software, hardware, research and design are methods. The problem decides which ones are used.
+      
       - Experimentation is essential: A hypothesis is only worth having if it can be tested, and only useful if the test is recorded.
+      
       - Craft matters: Details are not decoration. The joint, the label, the error message — they are the work.
+      
       - Value is measured by what endures: We would rather make one thing that lasts than five that impress for a season.
 
       ### Approach
     
       1. Question: Find the version of the problem that is actually worth answering.
+      
       2. Investigate: Read, ask, take things apart. Understand the constraints before proposing anything.
+      
       3. Experiment: Test the riskiest assumption cheaply and early, and write down what happened.
+      
       4. Design: Give the answer a form: structure, interface, materials, language.
+      
       5. Engineer: Build it properly enough to survive contact with real use.
+      
       6. Refine: Remove what the prototype proved unnecessary.
+      
       7. Release or Learn: Ship it, or document why not. Both are results.
     image: images/about.jpg
     image_alt: Our team in the meeting room
