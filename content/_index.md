@@ -62,7 +62,7 @@ sections:
       - label: Get in touch →
         url: /contact
         style: button
-    image: /images/cta.svg
+    image: images/cta.svg
     image_alt: Illustration
     bg_color: light
 seo:
