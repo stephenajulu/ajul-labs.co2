@@ -16,10 +16,10 @@ sections:
       The laboratory began after hours, as a place to test ideas that did not fit anywhere else — a spare desk, a notebook, and the freedom to follow a question further than was strictly sensible. That freedom is still the point.
 
       What changed is the standard. An independent laboratory can explore whatever it likes, but it owes the work the discipline of a real institution: careful records, honest claims, and artefacts that hold up outside the workshop.
-
-      Our mission is to explore possibilities and craft useful, enduring artefacts and to be honest about which of the two happened.
-    
-      ### Principles
+   
+  - type: content_section
+    title: Principles
+    content: >-
     
       - Curiosity is our starting point: Work begins with a question worth the effort, not with a service we want to sell.
       
@@ -30,9 +30,12 @@ sections:
       - Craft matters: Details are not decoration. The joint, the label, the error message — they are the work.
       
       - Value is measured by what endures: We would rather make one thing that lasts than five that impress for a season.
+      
+  - type: content_section
+    title: Approach
+    subtitle: Curiosity without boundaries. Engineering with intention.
+    content: >-
 
-      ### Approach
-    
       1. Question: Find the version of the problem that is actually worth answering.
       
       2. Investigate: Read, ask, take things apart. Understand the constraints before proposing anything.
@@ -46,6 +49,7 @@ sections:
       6. Refine: Remove what the prototype proved unnecessary.
       
       7. Release or Learn: Ship it, or document why not. Both are results.
+      
   - type: cta_section
     section_id: cta
     title: Have a question worth the effort? Start there.
