@@ -1,9 +1,9 @@
 ---
-title: A workbench for questions that don’t fit anywhere else.
-subtitle: About Ajul Labs
+title: About Ajul Labs
 hide_title: false
 sections:
   - type: content_section
+    title: A workbench for questions that don’t fit anywhere else.
     content: >-
       Ajul Labs is an independent experimental innovation laboratory. It exists to explore ideas, investigate possibilities, and develop useful, thoughtfully crafted, enduring artefacts.
 
