@@ -16,8 +16,11 @@ sections:
       What changed is the standard. An independent laboratory can explore whatever it likes, but it owes the work the discipline of a real institution: careful records, honest claims, and artefacts that hold up outside the workshop.
 
       Our mission is to explore possibilities and craft useful, enduring artefacts and to be honest about which of the two happened.
-
-
+    image: images/about.jpg
+    image_alt: Our team in the meeting room
+   
+  - type: content_section
+    content: >-
       ### Principles
     
       - Curiosity is our starting point: Work begins with a question worth the effort, not with a service we want to sell.
@@ -45,8 +48,6 @@ sections:
       6. Refine: Remove what the prototype proved unnecessary.
       
       7. Release or Learn: Ship it, or document why not. Both are results.
-    image: images/about.jpg
-    image_alt: Our team in the meeting room
   - type: cta_section
     section_id: cta
     title: Have a question worth the effort? Start there.
