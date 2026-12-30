@@ -19,6 +19,7 @@ sections:
 
 
       ### Principles
+    
       - Curiosity is our starting point: Work begins with a question worth the effort, not with a service we want to sell.
       - Disciplines are tools, not boundaries: Software, hardware, research and design are methods. The problem decides which ones are used.
       - Experimentation is essential: A hypothesis is only worth having if it can be tested, and only useful if the test is recorded.
@@ -26,6 +27,7 @@ sections:
       - Value is measured by what endures: We would rather make one thing that lasts than five that impress for a season.
 
       ### Approach
+    
       1. Question: Find the version of the problem that is actually worth answering.
       2. Investigate: Read, ask, take things apart. Understand the constraints before proposing anything.
       3. Experiment: Test the riskiest assumption cheaply and early, and write down what happened.
