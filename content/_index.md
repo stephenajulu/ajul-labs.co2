@@ -5,8 +5,8 @@ sections:
   - type: hero_section
     section_id: hero
     title: >-
-      Building impactful & enduring artefacts
-    content: "Founded by Ajulu, we are an independent innovation laboratory. <br> Interesting Ideas. Questionable Experiments. Useful Discoveries."
+      Building Impactful Artefacts
+    content: "Founded by Ajulu, we are an independent innovation laboratory with a focus on interesting ideas, questionable experiments and useful discoveries."
   - type: portfolio_section
     section_id: latest-projects
     layout_style: mosaic
