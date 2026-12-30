@@ -6,7 +6,7 @@ sections:
     section_id: hero
     title: >-
       Building impactful & enduring artefacts
-    content: "Founded by Ajulu <br> Where Curiosity Gets A Workbench. <br> We are an independent innovation laboratory. <br> Interesting Ideas. Questionable Experiments. Useful Discoveries."
+    content: "Founded by Ajulu <br>  We are an independent innovation laboratory. <br> Interesting Ideas. Questionable Experiments. Useful Discoveries."
   - type: portfolio_section
     section_id: latest-projects
     layout_style: mosaic
@@ -43,9 +43,9 @@ sections:
         content:
   - type: cta_section
     section_id: cta
-    title: Curiosity is where it starts...
+    title: Where Curiosity Gets A Workbench.
     content: >-
-       Making is where it gets interesting. Ajul Labs explores ideas across disciplines, challenges assumptions, and turns promising possibilities into tangible artefacts through research, design, experimentation, and engineering. Have an interesting challenge? 
+       Curiosity is where it starts. Making is where it gets interesting. Ajul Labs explores ideas across disciplines, challenges assumptions, and turns promising possibilities into tangible artefacts through research, design, experimentation, and engineering. Have an interesting challenge? 
     actions:
       - label: Get In Touch ↗
         url: /about
