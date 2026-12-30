@@ -50,14 +50,9 @@ sections:
       
       7. Release or Learn: Ship it, or document why not. Both are results.
 
-  - type: content_section
-    title: Founder & Laboratory
-    content: >-
-      Founded and led by Stephen Ajulu, Ajul Labs brings together curiosity, multidisciplinary thinking and practical engineering to explore ideas and create useful artefacts.
-
-      The laboratory began after hours, as a place to test ideas that did not fit anywhere else. It has since become an independent practice with its own questions, its own bench, and a growing body of documented work.
   - type: grid_section
-    subtitle: Main Team
+    title: Team
+    subtitle: Founded and led by Stephen Ajulu, Ajul Labs brings together curiosity, multidisciplinary thinking and practical engineering to explore ideas and create useful artefacts. The laboratory began after hours, as a place to test ideas that did not fit anywhere else. It has since become an independent practice with its own questions, its own bench, and a growing body of documented work.
     col_number: two
     grid_items:
       - title: The Most High Yah
