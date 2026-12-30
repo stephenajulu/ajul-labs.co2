@@ -10,9 +10,20 @@ sections:
   - type: portfolio_section
     section_id: latest-projects
     layout_style: mosaic
-    projects_number: 4
+    projects_number: 6
     view_all_label: Browse the archive
     view_all_url: portfolio
+  - type: cta_section
+    section_id: cta
+    title: Curiosity is where it starts. Making is where it gets interesting.
+    subtitle: Curiosity without boundaries. Engineering with intention.
+    content: >-
+       Ajul Labs explores ideas across disciplines, challenges assumptions, and turns promising possibilities into tangible artefacts through research, design, experimentation, and engineering.
+    actions:
+      - label: The Studio →
+        url: /about
+        style: button
+    bg_color: light
   - type: grid_section
     section_id: services
     title: What we explore
