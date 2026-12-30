@@ -6,7 +6,7 @@ sections:
     section_id: hero
     title: >-
       Building impactful & enduring artefacts
-    content: "Where Curiosity Gets A Workbench. <br> Founded by Ajulu <br> We are an independent innovation laboratory. <br> Our Philosophy: Interesting Ideas. Questionable Experiments. Useful Discoveries."
+    content: "Founded by Ajulu <br> Where Curiosity Gets A Workbench. <br> We are an independent innovation laboratory. <br> Interesting Ideas. Questionable Experiments. Useful Discoveries."
   - type: portfolio_section
     section_id: latest-projects
     layout_style: mosaic
