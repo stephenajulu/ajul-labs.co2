@@ -6,7 +6,7 @@ sections:
     section_id: hero
     title: >-
       Building impactful & enduring artefacts
-    content: "We are an independent innovation laboratory. <br> Our Philosophy: Interesting Ideas. Questionable Experiments. Useful Discoveries. <br> Founded by Ajulu."
+    content: "Where Curiosity Gets A Workbench. <br> Founded by Ajulu <br> We are an independent innovation laboratory. <br> Our Philosophy: Interesting Ideas. Questionable Experiments. Useful Discoveries."
   - type: portfolio_section
     section_id: latest-projects
     layout_style: mosaic
@@ -51,8 +51,6 @@ sections:
       - label: Get in touch →
         url: /contact
         style: button
-    image: images/cta.svg
-    image_alt: Illustration
     bg_color: light
 seo:
   title: Ajul Labs — Independent Experimental Innovation Laboratory
