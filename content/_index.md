@@ -6,8 +6,7 @@ sections:
     section_id: hero
     title: >-
       Building impactful & enduring artefacts
-    subtitle: Interesting Ideas. Questionable Experiments. Useful Discoveries.
-    content:
+    content: Interesting Ideas. Questionable Experiments. Useful Discoveries.
   - type: portfolio_section
     section_id: latest-projects
     layout_style: tiles
