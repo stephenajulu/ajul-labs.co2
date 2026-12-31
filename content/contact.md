@@ -11,7 +11,7 @@ sections:
       An interesting question, an ambitious idea, an unconventional challenge. Every worthwhile project starts somewhere — and curiosity is reason enough to write.
 
 
-      Direct: [hello@ajul-labs.co](mailto:alungje73@gmail.com).
+      Direct - [hello@ajul-labs.co](mailto:alungje73@gmail.com).
 
 
       What to include
@@ -63,7 +63,7 @@ sections:
     submit_label: Send Message
 seo:
   title: Contact — Ajul Labs
-  description: Start a conversation with Ajul Labs: project commissions, research collaborations, product and venture interest, partnerships, or simply an interesting question.
+  description: Start a conversation with Ajul Labs about project commissions, research collaborations, product and venture interest, partnerships, or simply an interesting question.
   extra:
     - name: 'og:type'
       value: website
@@ -72,13 +72,13 @@ seo:
       value: Contact — Ajul Labs
       keyName: property
     - name: 'og:description'
-      value: Start a conversation with Ajul Labs: project commissions, research collaborations, product and venture interest, partnerships, or simply an interesting question.
+      value: Start a conversation with Ajul Labs about project commissions, research collaborations, product and venture interest, partnerships, or simply an interesting question.
       keyName: property
     - name: 'twitter:card'
       value: summary
     - name: 'twitter:title'
       value: Contact — Ajul Labs
     - name: 'twitter:description'
-      value: Start a conversation with Ajul Labs: project commissions, research collaborations, product and venture interest, partnerships, or simply an interesting question.
+      value: Start a conversation with Ajul Labs about project commissions, research collaborations, product and venture interest, partnerships, or simply an interesting question.
 layout: advanced
 ---
