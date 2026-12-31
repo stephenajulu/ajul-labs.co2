@@ -6,10 +6,26 @@ sections:
     section_id: contact-form
     content: >-
       ### Let’s make something worthwhile
-      <br>
 
-      Complete our contact form or send us an email at
-      [hello@ajustudio.co](mailto:alungje73@gmail.com).
+
+      An interesting question, an ambitious idea, an unconventional challenge. Every worthwhile project starts somewhere — and curiosity is reason enough to write.
+
+
+      Direct: [hello@ajul-labs.co](mailto:alungje73@gmail.com).
+
+
+      What to include
+
+      - What you are trying to make or understand
+
+      - Why it matters now
+
+      - What stage it has reached
+
+      - Anything you have already tried
+
+
+      Enquiries are read personally, usually within a few working days. Not every enquiry is accepted — capacity is small, and the work has to be interesting. Anyone is welcome to write: researchers, students, founders, institutions, or the simply curious.
 
     form_id: contactForm
     form_action: /thank-you
@@ -29,9 +45,12 @@ sections:
         label: What services are you looking for?
         default_value: Please select
         options:
-          - Brand Identity
-          - Website Design & Development
-          - Brand & Digital Prescence
+          - General Enquiries
+          - Project Commission
+          - Research Collaboration
+          - Product or venture
+          - Partnership
+          - Something else
       - input_type: textarea
         name: message
         label: Message
@@ -43,23 +62,23 @@ sections:
           can be contacted.
     submit_label: Send Message
 seo:
-  title: Contact
-  description: This is the contact page
+  title: Contact — Ajul Labs
+  description: Start a conversation with Ajul Labs: project commissions, research collaborations, product and venture interest, partnerships, or simply an interesting question.
   extra:
     - name: 'og:type'
       value: website
       keyName: property
     - name: 'og:title'
-      value: Contact
+      value: Contact — Ajul Labs
       keyName: property
     - name: 'og:description'
-      value: This is the contact page
+      value: Start a conversation with Ajul Labs: project commissions, research collaborations, product and venture interest, partnerships, or simply an interesting question.
       keyName: property
     - name: 'twitter:card'
       value: summary
     - name: 'twitter:title'
-      value: Contact
+      value: Contact — Ajul Labs
     - name: 'twitter:description'
-      value: This is the contact page
+      value: Start a conversation with Ajul Labs: project commissions, research collaborations, product and venture interest, partnerships, or simply an interesting question.
 layout: advanced
 ---
