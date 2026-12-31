@@ -12,3 +12,5 @@ Thank you for reaching out to **Ajul Labs**. We appreciate your inquiry and are 
 Our team will review your message and get back to you within 1–2 business days.
 
 In the meantime, feel free to explore our recent [works](/portfolio/) or read our latest [journals](/blog/).
+
+You can also learn more [about us at Ajul Labs](/about/).
