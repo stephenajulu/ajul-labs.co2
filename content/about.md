@@ -51,6 +51,36 @@ sections:
       7. Release or Learn: Ship it, or document why not. Both are results.
 
   - type: grid_section
+    section_id: services
+    title: Areas of Exploration
+    subtitle: Follow the question, not the industry.
+    col_number: three
+    grid_items:
+      - title: Digital & Intelligent Systems
+        subtitle: Software, websites, data and systems that reason, remember and adapt.
+        image:
+        content:
+      - title: Physical Products & Engineering
+        subtitle: Objects, mechanisms and hardware meant to be used and repaired.
+        image:
+        content:
+      - title: Research & Emerging Technologies
+        subtitle: Questions asked early, while the answers are still cheap.
+        image:
+        content:
+      - title: Sustainable & Resilient Systems
+        subtitle: Infrastructure that keeps working when the conditions change.
+        image:
+        content:
+      - title: Experiences & Interactions
+        subtitle: Interfaces, tools and environments people actually inhabit.
+        image:
+        content:
+      - title: Experimental Ventures
+        subtitle: Discoveries that outgrow the bench and become something else.
+        image:
+        content:
+  - type: grid_section
     title: Team
     col_number: three
     grid_items:
