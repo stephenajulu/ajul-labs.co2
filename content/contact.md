@@ -4,8 +4,9 @@ hide_title: false
 sections:
   - type: form_section
     section_id: contact-form
+    subtitle: Let’s make something worthwhile
     content: >-
-      Let’s build something great together.<br>
+      Let’s make something worthwhile<br>
 
       Complete our contact form or send us an email at
       [hello@ajustudio.co](mailto:alungje73@gmail.com).
