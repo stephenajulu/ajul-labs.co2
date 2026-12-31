@@ -1,6 +1,6 @@
 ---
 title: Work
-subtitle: Experiments, prototypes, research and ventures. Work on the bench spans from first questions to systems already in use — and it is documented at whatever stage it has reached.
+subtitle: Experiments, prototypes, research and ventures. Work on the bench spans from first questions to systems already in use, and it is documented at whatever stage it has reached.
 layout_style: mosaic
 seo:
   title: Work — Ajul Labs
@@ -16,7 +16,7 @@ seo:
       value: Projects, experiments, prototypes, research and ventures from Ajul Labs — from first questions to systems already in use.
       keyName: property
     - name: 'og:image'
-      value: images/work-book-1.jpg
+      value: images/ajul-workstation.jpeg
       keyName: property
       relativeUrl: true
     - name: 'twitter:card'
@@ -26,7 +26,7 @@ seo:
     - name: 'twitter:description'
       value: Projects, experiments, prototypes, research and ventures from Ajul Labs — from first questions to systems already in use.
     - name: 'twitter:image'
-      value: images/work-book-1.jpg
+      value: images/ajul-workstation.jpeg
       relativeUrl: true
 layout: portfolio
 ---
