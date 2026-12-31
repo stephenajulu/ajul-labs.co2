@@ -10,22 +10,22 @@
         "has_nav": true,
         "nav_links": [
             {
-                "label": "WORK",
+                "label": "Work",
                 "url": "/portfolio/",
                 "style": "link"
             },
             {
-                "label": "JOURNAL",
+                "label": "Journal",
                 "url": "/blog/",
                 "style": "link"
             },
             {
-                "label": "ABOUT",
+                "label": "About",
                 "url": "/about/",
                 "style": "link"
             },
             {
-                "label": "START A PROJECT →",
+                "label": "Start a Project →",
                 "url": "/contact/",
                 "style": "button"
             }
