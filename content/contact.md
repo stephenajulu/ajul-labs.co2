@@ -25,7 +25,7 @@ sections:
       - Anything you have already tried
 
 
-      Enquiries are read personally, usually within a few working days. Not every enquiry is accepted — capacity is small, and the work has to be interesting. Anyone is welcome to write: researchers, students, founders, institutions, or the simply curious.
+        Enquiries are read personally, usually within a few working days. Not every enquiry is accepted — capacity is small, and the work has to be interesting. Anyone is welcome to write: researchers, students, founders, institutions, or the simply curious.
 
     form_id: contactForm
     form_action: /thank-you
