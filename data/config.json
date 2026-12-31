@@ -36,6 +36,13 @@
         "has_social": true,
         "social_links": [
             {
+                "label": "GitHub",
+                "url": "https://github.com/ajullabs",
+                "style": "icon",
+                "icon": "github",
+                "new_window": true
+            },
+            {
                 "label": "Instagram",
                 "url": "https://www.instagram.com/ajullabs",
                 "style": "icon",
@@ -43,10 +50,10 @@
                 "new_window": true
             },
             {
-                "label": "Facebook",
-                "url": "https://dribbble.com/ajullabs",
+                "label": "X",
+                "url": "https://x.com/ajullabs",
                 "style": "icon",
-                "icon": "facebook",
+                "icon": "twitter",
                 "new_window": true
             }
         ]
