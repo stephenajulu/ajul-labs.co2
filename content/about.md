@@ -80,6 +80,10 @@ sections:
         subtitle: Discoveries that outgrow the bench and become something else.
         image:
         content:
+  - type: content_section
+    content: >-
+      Ajul Labs is not restricted to a technology, a sector or a type of artefact. One project might be an off-grid library; the next, a growing system; the next, a business operating system. The connecting thread is curiosity, investigation and careful making.
+
   - type: grid_section
     title: Team
     col_number: three
