@@ -10,22 +10,22 @@
         "has_nav": true,
         "nav_links": [
             {
-                "label": "Portfolio",
+                "label": "WORK",
                 "url": "/portfolio/",
                 "style": "link"
             },
             {
-                "label": "Journal",
+                "label": "JOURNAL",
                 "url": "/blog/",
                 "style": "link"
             },
             {
-                "label": "About",
+                "label": "ABOUT",
                 "url": "/about/",
                 "style": "link"
             },
             {
-                "label": "Inquire →",
+                "label": "START A PROJECT →",
                 "url": "/contact/",
                 "style": "button"
             }
@@ -37,16 +37,16 @@
         "social_links": [
             {
                 "label": "Instagram",
-                "url": "https://www.instagram.com/ajustudio",
+                "url": "https://www.instagram.com/ajullabs",
                 "style": "icon",
                 "icon": "instagram",
                 "new_window": true
             },
             {
-                "label": "Dribbble",
-                "url": "https://dribbble.com/ajustudio",
+                "label": "Facebook",
+                "url": "https://dribbble.com/ajullabs",
                 "style": "icon",
-                "icon": "dribbble",
+                "icon": "facebook",
                 "new_window": true
             }
         ]
